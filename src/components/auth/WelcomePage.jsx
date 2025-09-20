@@ -61,12 +61,15 @@ export default function WelcomePage({ onLogin }) {
         >
           <div className="flex justify-center mb-6">
             <div className="w-20 h-20 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg">
-              <DollarSign className="w-10 h-10 text-white" />
+              <span className="text-3xl font-bold text-white">B</span>
             </div>
           </div>
-          <h1 className="text-5xl font-bold text-slate-900 mb-4">
-            Welcome to FinTrackr
+          <h1 className="text-5xl font-bold text-slate-900 mb-4 font-serif italic">
+            Budget & Beyond
           </h1>
+          <p className="text-lg text-slate-500 mb-2 font-light">
+            Your Financial Journey
+          </p>
           <p className="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
             Take control of your financial future with our comprehensive
             personal finance tracker. Manage debts, track savings, monitor
@@ -125,7 +128,7 @@ export default function WelcomePage({ onLogin }) {
           <Card className="border-0 shadow-lg bg-white/80 backdrop-blur-sm">
             <CardHeader>
               <CardTitle className="text-2xl font-bold text-slate-900 mb-4">
-                Why Choose FinTrackr?
+                Why Choose Budget & Beyond?
               </CardTitle>
             </CardHeader>
             <CardContent>

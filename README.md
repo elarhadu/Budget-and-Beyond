@@ -1,4 +1,4 @@
-# FinTrackr - Financial Tracker App
+# Budget & Beyond - Your Financial Freedom Journey
 
 A comprehensive React-based financial management application designed to help users track their financial journey towards freedom. Built with modern web technologies and featuring a beautiful, responsive UI.
 
@@ -54,7 +54,7 @@ A comprehensive React-based financial management application designed to help us
 ## 📁 Project Structure
 
 ```
-FinTrackr/
+Budget & Beyond/
 ├── src/
 │   ├── components/
 │   │   ├── ui/                 # Reusable UI components
@@ -92,7 +92,7 @@ FinTrackr/
 
    ```bash
    git clone <repository-url>
-   cd FinTrackr
+   cd Budget & Beyond
    ```
 
 2. **Install dependencies**
@@ -155,7 +155,7 @@ Create a `.env` file in the root directory:
 
 ```env
 VITE_API_URL=your_api_url_here
-VITE_APP_NAME=FinTrackr
+VITE_APP_NAME=Budget & Beyond
 ```
 
 ### Customization
@@ -215,8 +215,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email support@fintrackr.com or join our community Discord.
+For support, email support@budgetandbeyond.com or join our community Discord.
 
 ---
 
-**FinTrackr** - Your journey to financial freedom starts here! 💰✨
+**Budget & Beyond** - Your journey to financial freedom starts here! 💰✨
