@@ -1,0 +1,56 @@
+{
+  "name": "Debt",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the debt (e.g., Federal Student Loan, Mom's Loan)"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "student_loan",
+        "personal_loan",
+        "credit_card",
+        "family_friend",
+        "other"
+      ],
+      "default": "student_loan",
+      "description": "Type of debt"
+    },
+    "original_amount": {
+      "type": "number",
+      "description": "Original debt amount"
+    },
+    "current_balance": {
+      "type": "number",
+      "description": "Current remaining balance"
+    },
+    "minimum_payment": {
+      "type": "number",
+      "description": "Minimum monthly payment required"
+    },
+    "interest_rate": {
+      "type": "number",
+      "description": "Annual interest rate percentage"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Next payment due date"
+    },
+    "creditor": {
+      "type": "string",
+      "description": "Who you owe the money to"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about the debt"
+    }
+  },
+  "required": [
+    "name",
+    "original_amount",
+    "current_balance"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Budget",
+  "type": "object",
+  "properties": {
+    "annual_income": {
+      "type": "number",
+      "description": "Total annual income"
+    },
+    "debt_percentage": {
+      "type": "number",
+      "default": 30,
+      "description": "Percentage allocated to debt payments"
+    },
+    "savings_percentage": {
+      "type": "number",
+      "default": 20,
+      "description": "Percentage allocated to savings"
+    },
+    "living_expenses_percentage": {
+      "type": "number",
+      "default": 40,
+      "description": "Percentage for everyday living expenses"
+    },
+    "investment_percentage": {
+      "type": "number",
+      "default": 10,
+      "description": "Percentage allocated to investments"
+    },
+    "year": {
+      "type": "number",
+      "description": "Budget year"
+    }
+  },
+  "required": [
+    "annual_income",
+    "year"
+  ]
+}

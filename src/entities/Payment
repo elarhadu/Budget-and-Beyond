@@ -1,0 +1,40 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "debt_id": {
+      "type": "string",
+      "description": "ID of the debt this payment is for"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Payment amount"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the payment was made"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "bank_transfer",
+        "check",
+        "cash",
+        "credit_card",
+        "other"
+      ],
+      "default": "bank_transfer",
+      "description": "How the payment was made"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes about this payment"
+    }
+  },
+  "required": [
+    "debt_id",
+    "amount",
+    "payment_date"
+  ]
+}

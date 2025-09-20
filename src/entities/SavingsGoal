@@ -1,0 +1,52 @@
+{
+  "name": "SavingsGoal",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the savings goal"
+    },
+    "target_amount": {
+      "type": "number",
+      "description": "Target amount to save"
+    },
+    "current_amount": {
+      "type": "number",
+      "default": 0,
+      "description": "Current saved amount"
+    },
+    "target_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Target completion date"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "default": "medium",
+      "description": "Priority level of this goal"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "emergency_fund",
+        "vacation",
+        "car",
+        "house_down_payment",
+        "education",
+        "other"
+      ],
+      "default": "other",
+      "description": "Category of savings goal"
+    }
+  },
+  "required": [
+    "name",
+    "target_amount"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Investment",
+  "type": "object",
+  "properties": {
+    "symbol": {
+      "type": "string",
+      "description": "Stock symbol (e.g., AAPL, TSLA)"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Full company name"
+    },
+    "shares_owned": {
+      "type": "number",
+      "description": "Number of shares owned"
+    },
+    "average_cost_per_share": {
+      "type": "number",
+      "description": "Average cost per share"
+    },
+    "current_price": {
+      "type": "number",
+      "description": "Current stock price"
+    },
+    "purchase_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of purchase"
+    },
+    "investment_type": {
+      "type": "string",
+      "enum": [
+        "stock",
+        "etf",
+        "mutual_fund",
+        "bond",
+        "crypto"
+      ],
+      "default": "stock",
+      "description": "Type of investment"
+    }
+  },
+  "required": [
+    "symbol",
+    "shares_owned",
+    "average_cost_per_share"
+  ]
+}

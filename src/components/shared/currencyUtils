@@ -1,0 +1,32 @@
+const currencies = {
+  USD: { symbol: '$', name: 'US Dollar' },
+  GBP: { symbol: '£', name: 'British Pound' },
+  CAD: { symbol: 'C$', name: 'Canadian Dollar' },
+  GHS: { symbol: '₵', name: 'Ghanaian Cedi' }
+};
+
+export const formatCurrency = (amount, currencyCode = 'USD') => {
+  const currency = currencies[currencyCode] || currencies.USD;
+  
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: currencyCode,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  }).format(amount || 0);
+};
+
+export const getCurrencySymbol = (currencyCode = 'USD') => {
+  return currencies[currencyCode]?.symbol || '$';
+};
+
+export const getCurrencyName = (currencyCode = 'USD') => {
+  return currencies[currencyCode]?.name || 'US Dollar';
+};
+
+export const getSupportedCurrencies = () => {
+  return Object.keys(currencies).map(code => ({
+    code,
+    ...currencies[code]
+  }));
+};
